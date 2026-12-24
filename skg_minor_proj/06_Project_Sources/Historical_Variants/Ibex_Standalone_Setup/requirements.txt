@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+fusesoc==2.4.3
+edalize==0.6.8
+packaging==26.3
